@@ -31,6 +31,9 @@ public class SortVisualizer extends JFrame {
                 new BottomMergeSort(),
                 new HeapSort(),
                 new QuickSort(),
+                new QuickSortNoShuffle(),
+                new QuickSort3Way(),
+                new QuickSort3WayNoShuffle(),
                 new MySort()          // the "extra sort" slot for students who finish early
         };
     }
